@@ -1,4 +1,5 @@
-|                              <img src="https://raw.githubusercontent.com/euroargodev/virtualfleet/master/docs/_static/repo_picture_tight.png" alt="VirtualFleet logo" width="400"><br>``VirtualFleet`` is a Python package to compute and analyse simulations of virtual Argo float trajectories.                              |
+|                              
+<img width="500" height="405" alt="VF_HandsOn" src="https://github.com/user-attachments/assets/36f8cf53-3af9-400c-b42a-39f2ab778507" /><br>``VirtualFleet`` is a Python package to compute and analyse simulations of virtual Argo float trajectories.                              |
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 
 This repo is meant to host some contents (codes, examples, presentations, python env, ...) for VirtualFleet tutorials and workshop
@@ -18,4 +19,5 @@ Managed by:
 <img src="https://user-images.githubusercontent.com/59824937/146353317-56b3e70e-aed9-40e0-9212-3393d2e0ddd9.png" height="100">
 </a>
 </div>  
+
 
